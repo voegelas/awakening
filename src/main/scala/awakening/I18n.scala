@@ -68,7 +68,8 @@ object I18n {
 
   val English = Language("en", "English")
   val Italian = Language("it", "Italiano")
-  val AllLanguages = List(English, Italian)
+  val German = Language("de", "German")
+  val AllLanguages = List(English, Italian, German)
   val LanguageCodes = AllLanguages.map(_.code)
 
   private var current: Language = English

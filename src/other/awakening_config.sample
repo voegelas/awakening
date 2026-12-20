@@ -22,7 +22,9 @@
 
 # Language used for the text displayed by the program.
 # Must be one of:
-#  en (English, the default), it (Italian)
+#  en (English, the default)
+#  it (Italian)
+#  de (German)
 # Commands that you type, as well as card, country and scenario names,
 # are always in English.
 language =

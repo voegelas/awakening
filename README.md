@@ -145,7 +145,7 @@ enforce the appropriate rule changes associated with the *Awakening* expansion.
 
 ## Language
 
-The text displayed by the program is available in English (the default) and Italian.
+The text displayed by the program is available in English (the default), Italian and German.
 To choose the language, start the program with the `--language` option:
 ```
 awakening --language=it
